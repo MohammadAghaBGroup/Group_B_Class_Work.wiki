@@ -1,0 +1,1 @@
+Computer Science  is Study of problem solving and study of algorithm via Math and logics 
