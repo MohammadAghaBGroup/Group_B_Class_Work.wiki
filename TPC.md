@@ -1,0 +1,2 @@
+TCP
+The TCP protocol is Transmission Control Protocol which lies between the Application layer and network layer used to provide reliable stream delivery service i.e. deliver data as a stream of bytes, also receive data as a stream of bytes.. 
